@@ -4,6 +4,8 @@
 
 This plugin adds the openai-codex provider to DeepSeek Harness using ChatGPT OAuth (PKCE) and a ChatGPT Plus or Pro subscription rather than an API key.
 
+This is an independent open-source project and is not affiliated with or endorsed by OpenAI.
+
 ## Requirements
 
 - DeepSeek Harness with the web profile
