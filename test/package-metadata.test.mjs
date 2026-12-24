@@ -22,7 +22,7 @@ test('publishes standalone package metadata', async () => {
     '@deepseek-ai/cordis': '>=4.0.1 <5.0.0',
     '@deepseek-ai/dsh-llm': '>=0.1.0-rc.7 <0.2.0',
     '@deepseek-ai/dsh-llm-pi-ai': '>=0.1.0-rc.7 <0.2.0',
-    '@earendil-works/pi-ai': '>=0.82.1 <0.83.0',
+    '@earendil-works/pi-ai': '>=0.82.1',
   });
   assert.deepEqual(packageJson.files, [
     'index.js',
